@@ -1,0 +1,18 @@
+all:
+  children:
+    cisco1:
+      children:
+        ciscoIOS:
+          hosts:
+            CSR1:
+    cisco2:
+      children:
+        ciscoIOSXR:
+          hosts:
+            XR1:
+  vars:
+    inventory_username: inventory_user
+    inventory_password: inventory_123
+    default_username: inventory_user
+    default_password: inventory_123
+    ntp_server: 1.1.1.1
